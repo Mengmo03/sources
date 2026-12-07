@@ -957,7 +957,7 @@ MetaGer,<p>墙内应该可以稳定连接的搜索引擎（可能比较慢）<br
 Gaffiot,<p>一个拉-法在线词典<br/></p>,https://micmap.org/dicfro/introduction/gaffiot,拉丁语
 【W】中国民间档案馆,<p>该站点致力于提供有关中国人民寻求恢复其国家历史的运动的重要文件、电影、博客和出版物。<br/></p>,https://minjian-danganguan.org/zh,历史相关
 Zlib镜像网址检测工具,<p>另一个收集第三方Zlibrary镜像站的网站<br/></p>,https://mirror.yibook.org/,Zlibrary相关
-Emoji Mart,<p>一个开源的用于web 的表情选择器 HTML 组件<br/><a class="outline" href="https://github.com/missive/emoji-mart" role="button" target="_blank">查看源码</a></p>,https://missiveapp.com/open/emoji-mart,素材相关
+Emoji Mart,<p>一个开源的用于web 的表情选择器 HTML 组件<br/><a class="outline" href="https://github.com/missive/emoji-mart" role="button" target="_blank">查看源码</a></p>,https://missiveapp.com/open/emoji-mart,前端框架
 Mixkit Sound,<p>一家专门提供各种免费、可商用素材的网站。<br/></p>,https://mixkit.co/free-sound-effects/bleep/,素材相关
 Mixkit,<p>一个免费的视频素材网站，具体授权情况<a href="https://mixkit.co/license/" target="_blank">见此</a><br/></p>,https://mixkit.co/license/,素材相关
 TurnDown,一个支持把Html转成Markdown的纯前端工具。提供了一个Demo界面可以让你直接把HTML转换成Markdown，非常方便，同时也在<a href="https://github.com/mixmark-io/turndown">GitHub</a>开源,https://mixmark-io.github.io/turndown/,文件处理
@@ -1050,7 +1050,7 @@ Relingo,<p>一个可以在浏览任何网站的时候渐进地背单词的Chrome
 布朗大学近代古巴华工档案全文影像库,美国布朗大学将其馆藏的古巴近代华工原始档案全文数码化，放在互联网上供公众免费使用。这批档案总计126件，时间为1820-1892，大多是信件、各类文书、官私公文、宗教文件等原始资料。资料的语言似乎都是西班牙文，大多是手写，馆方对每一件资料的内容都有简略的英文介绍，如时间、文件内容等。所有资料均可在线浏览，也可通过截图方式进行保存。馆方版权声明显示，对于研究者可以不受限制使用这批资料。<br/>布朗大学还藏有一个Anne S.K. Brown军事收藏品全文影像库。,https://repository.library.brown.edu/studio/collections/id_754/?page=1,历史相关
 Resumd,一个可以用Markdown做简历的网站，支持导出PDF，但是样式比较基础,https://resumd.t9t.io/,文件处理
 Markdown简历,一个支持用Markdown做简历的网站，模板比较美观，可以免登录使用,https://resume.mdnice.com/,文件处理
-Reveal.js,<p>另一个可以制作很酷的网页幻灯片的网站，但需要懂一点HTML语法（Markdown也行！）<br/><a class="outline" href="https://revealjs.com/demo/" role="button" target="_blank">查看Demo</a></p>,https://revealjs.com/,文件处理
+Reveal.js,<p>另一个可以制作很酷的网页幻灯片的网站，但需要懂一点HTML语法（Markdown也行！）<br/><a class="outline" href="https://revealjs.com/demo/" role="button" target="_blank">查看Demo</a></p>,https://revealjs.com/,"文件处理, 前端框架"
 Ries.ai,一个浏览器插件。Ries 能帮你 在刷网页、看视频时 “无痛”地增加 适当的英语接触。,https://ries.ai/,"插件, 英语"
 康奈尔大学胡适数据库,<p>康奈尔大学图书馆的珍本和手稿收藏部保存着与胡适及其生活和工作有关的原始档案材料。<br/></p>,https://rmc.library.cornell.edu/hushih/,历史相关
 京都大学藏二战时期日本侵略亚洲各国珍稀照片、绘画数据库,这批图片资料大多数为二战时期日本随军画家、记者所绘制或拍摄，涉及地域包括东亚、东南亚、东北亚各被侵略国家，其中一些照片反映了战时的情况，相当珍贵。小编经过初步探索，中国相关的资料总计1569张，馆方又做了地域分类：内地664张、东北838张、蒙古26张、香港11张、台湾30张。（此为馆方分类，显然上述各地均属于中国领土。）所有照片或绘画均提供详细信息，如作者、地点、时间，并提供高分辨率图片下载。,https://rmda.kulib.kyoto-u.ac.jp/collection/asia-pc,历史图像
@@ -1397,7 +1397,7 @@ onecle,<p>SEC美国上市公司合同汇总（免费，2万+）<br/></p>,https:/
 tinkercad,<p>一个可免费用于非商业领域的3D模型网站，提供web版和app版<br/></p>,https://www.onshape.com/en/,在线工具
 小白工具箱,<p>一个搜集了SCIHub、ZLibrary、LibGen、Google和Google学术等网站镜像站的网站。<br/></p>,https://www.ooopn.com/,镜像列表
 Zlibrary 镜像列表,<p>收集Z-Library镜像的新替代域名，长期有效，每1小时刷新一次<br/></p>,https://www.ooopn.com/tool/zlibrary/,Zlibrary相关
-OS Templates,<p>另一个网站模板提供网站<br/></p>,https://www.os-templates.com/,素材相关
+OS Templates,<p>另一个网站模板提供网站<br/></p>,https://www.os-templates.com/,前端框架
 Baby Web Server,一个适用于Windows系统的即开即用的静态服务器。虽然理论上来讲你用python也可以实现。,https://www.pablosoftwaresolutions.com/html/baby_web_server.html,软件
 フリー素材ぱくたそ,<p>免费可商用的图库，但有一些限制条款，具体请<a href="https://www.pakutaso.com/userpolicy.html" target="_blank">见此</a><br/></p>,https://www.pakutaso.com/userpolicy.html,图片
 Palettable,<p>一个可以自动配色的网站<br/></p>,https://www.palettable.io/,图片绘制
